@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/ts-gitbook/_next/static/chunks/0qvqrcmg_a4tv.js"
+3:"/ts-gitbook/_next/static/chunks/3i0mvr8y19pht.js"
+4:I[18539,["$2","$3"],"ThemeProvider"]
+5:I[45150,["$2","$3"],"LiteProvider"]
+6:"ProgressProvider"
+7:I[91795,["$2","$3"],"$6"]
+8:"LangSuggestBanner"
+9:I[52162,["$2","$3"],"$8"]
+a:I[11874,["$2","$3"],"PwaRegister"]
+b:I[85996,["$2","$3"],"InstallPrompt"]
+c:I[99222,["$2","$3"],"MirrorShell"]
+d:I[10056,["$2","$3"],"default"]
+e:I[51838,["$2","$3"],"default"]
+f:"/ts-gitbook/_next/static/chunks/0bzlw50a738gt.js"
+10:I[44017,["$2","$3","$f"],"default"]
+14:"/ts-gitbook/_next/static/chunks/3m9oofkz-qdf_.js"
+15:"/ts-gitbook/_next/static/chunks/2c6f3nlpl3jtf.js"
+16:I[17054,["$2","$3","$14","$15"],"Nav"]
+17:I[54175,["$2","$3","$14","$15"],"TryChains"]
+18:I[6250,["$2","$3"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[6250,["$2","$3"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[6250,["$2","$3"],"$1e"]
+21:I[55793,["$2","$3"],"default",1]
+:HL["/ts-gitbook/_next/static/chunks/2j074q62f-47p.css","style"]
+:HL["/ts-gitbook/_next/static/media/GeistMono_Variable.p.42jdkyb02hb3d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ts-gitbook/_next/static/media/Geist_Variable-s.p.38tal-0yzr82m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ts-gitbook/_next/static/media/Unbounded_900-s.p.3iiaomphkm51-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+12:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$L16",null,{"locale":"ru"}],["$","$L17",null,{"locale":"ru"}]],[["$","script","script-0",{"src":"/ts-gitbook/_next/static/chunks/3m9oofkz-qdf_.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ts-gitbook/_next/static/chunks/2c6f3nlpl3jtf.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":"try","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Le",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
+0:{"P":null,"c":["","try",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ts-gitbook/_next/static/chunks/2j074q62f-47p.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/ts-gitbook/_next/static/chunks/0qvqrcmg_a4tv.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/ts-gitbook/_next/static/chunks/3i0mvr8y19pht.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"dark","data-lite":"off","suppressHydrationWarning":true,"className":"-FONpq_variable XJwpvq_variable QHMWbW_variable","children":[["$","head",null,{"children":[null,["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=localStorage.getItem('theme-pref');var sys=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',(p==='light'||p==='dark')?p:sys);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=localStorage.getItem('lite-pref');var c=(navigator.connection||{});var slow=c.saveData===true||c.effectiveType==='2g'||c.effectiveType==='slow-2g';var on=(p==='on')||((p==='auto'||p==null)&&slow);document.documentElement.setAttribute('data-lite',on?'on':'off');}catch(e){document.documentElement.setAttribute('data-lite','off');}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{document.documentElement.lang=/^\\/en(\\/|$)/.test(location.pathname)?'en':'ru';}catch(e){}})();"}}],false,["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=location.pathname;var b=\"/ts-gitbook\";if(b&&p.indexOf(b)===0)p=p.slice(b.length)||'/';var l=document.createElement('link');l.rel='canonical';l.href=\"https://ai.synergify.com\"+p;document.head.appendChild(l);}catch(e){}})();"}}]]}],["$","body",null,{"children":[null,["$","$L4",null,{"children":["$","$L5",null,{"children":[false,["$","$L7",null,{"children":[["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{"children":["$","$Ld",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Le",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L10",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]}]]}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/ts-gitbook/_next/static/chunks/2j074q62f-47p.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"O_XrnZn3YXftL1wldMVYv"}
+12:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a0a0f"}]]
+22:I[11845,["$2","$3"],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Попробуй до курса — Точка Сборки"}],["$","meta","1",{"name":"description","content":"Шесть цепочек команд, которые доводят одно реальное дело до конца: порядок в папке, письма из таблицы, сверка выписок, разбор заметок, незнакомая тема, домашний архив. Без записи и без почты."}],["$","meta","2",{"name":"author","content":"Alexander Mamaev"}],["$","link","3",{"rel":"manifest","href":"/ts-gitbook/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"publisher","content":"Synergify n-Labs"}],["$","meta","5",{"name":"robots","content":"noindex, nofollow"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Точка Сборки"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","9",{"property":"og:title","content":"Попробуй до курса — Точка Сборки"}],["$","meta","10",{"property":"og:description","content":"Шесть цепочек команд, которые доводят одно реальное дело до конца: порядок в папке, письма из таблицы, сверка выписок, разбор заметок, незнакомая тема, домашний архив. Без записи и без почты."}],["$","meta","11",{"property":"og:site_name","content":"Точка Сборки"}],["$","meta","12",{"property":"og:locale","content":"ru_RU"}],["$","meta","13",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","14",{"name":"twitter:card","content":"summary"}],["$","meta","15",{"name":"twitter:title","content":"Попробуй до курса — Точка Сборки"}],["$","meta","16",{"name":"twitter:description","content":"Шесть цепочек команд, которые доводят одно реальное дело до конца: порядок в папке, письма из таблицы, сверка выписок, разбор заметок, незнакомая тема, домашний архив. Без записи и без почты."}],["$","link","17",{"rel":"icon","href":"/ts-gitbook/icon.svg?icon.02colo4matpyy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L22","18",{}]]

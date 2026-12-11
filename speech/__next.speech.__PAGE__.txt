@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"/ts-gitbook/_next/static/chunks/0qvqrcmg_a4tv.js"
+3:"/ts-gitbook/_next/static/chunks/3i0mvr8y19pht.js"
+4:I[18539,["$2","$3"],"ThemeProvider"]
+5:I[45150,["$2","$3"],"LiteProvider"]
+6:"ProgressProvider"
+7:I[91795,["$2","$3"],"$6"]
+8:"LangSuggestBanner"
+9:I[52162,["$2","$3"],"$8"]
+a:I[11874,["$2","$3"],"PwaRegister"]
+b:I[85996,["$2","$3"],"InstallPrompt"]
+c:I[99222,["$2","$3"],"MirrorShell"]
+d:I[10056,["$2","$3"],"default"]
+e:I[51838,["$2","$3"],"default"]
+f:"/ts-gitbook/_next/static/chunks/0bzlw50a738gt.js"
+10:I[44017,["$2","$3","$f"],"default"]
+17:"/ts-gitbook/_next/static/chunks/3m9oofkz-qdf_.js"
+18:I[17054,["$2","$3","$17"],"Nav"]
+19:I[24279,["$2","$3","$17"],""]
+21:"ViewportBoundary"
+22:I[6250,["$2","$3"],"$21"]
+23:"MetadataBoundary"
+24:I[6250,["$2","$3"],"$23"]
+25:"$Sreact.suspense"
+:HL["/ts-gitbook/_next/static/chunks/2j074q62f-47p.css","style"]
+12:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L18",null,{"locale":"ru"}],["$","main",null,{"style":{"maxWidth":660,"margin":"0 auto","padding":"2.5rem 1.5rem"},"children":["$","section",null,{"style":{"border":"1px solid var(--border-color)","borderRadius":10,"padding":"1.25rem","background":"var(--bg-surface)","marginBottom":"2.5rem"},"children":[["$","h1",null,{"style":{"margin":"0 0 .5rem","fontSize":"1.4rem","color":"var(--text-primary)"},"children":"Ораторское мастерство"}],["$","p",null,{"style":{"margin":"0 0 1rem","fontSize":".95rem","lineHeight":1.55,"color":"var(--text-primary)","borderLeft":"3px solid var(--text-accent)","paddingLeft":".8rem"},"children":"Говорить так, чтобы за тобой шли — служа, а не манипулируя."}],["$","p",null,{"style":{"margin":"0 0 1.25rem","fontSize":".85rem","color":"var(--text-secondary)"},"children":"Шесть уроков, в каждом упражнение, которое можно сделать сегодня."}],["$","ol",null,{"style":{"margin":0,"paddingLeft":"1.1rem","display":"grid","gap":".7rem"},"children":[["$","li","prep",{"style":{"fontSize":".9rem","color":"var(--text-secondary)","lineHeight":1.5},"children":[["$","$L19",null,{"href":"/speech/prep/","style":{"color":"var(--text-accent)","fontWeight":600,"textDecoration":"none"},"children":"Подготовка речи"}],["$","div",null,{"children":"Понять, зачем ты выходишь говорить, и собрать материал под живую цель."}]]}],["$","li","plan",{"style":{"fontSize":".9rem","color":"var(--text-secondary)","lineHeight":1.5},"children":[["$","$L19",null,{"href":"/speech/plan/","style":{"color":"var(--text-accent)","fontWeight":600,"textDecoration":"none"},"children":"План выступления"}],["$","div",null,{"children":"Собрать выступление в ясную структуру под аудиторию и тайминг."}]]}],["$","li","devices",{"style":{"fontSize":".9rem","color":"var(--text-secondary)","lineHeight":1.5},"children":[["$","$L19",null,{"href":"/speech/devices/","style":{"color":"var(--text-accent)","fontWeight":600,"textDecoration":"none"},"children":"Ораторские приёмы"}],"$L1a"]}],"$L1b","$L1c","$L1d"]}]]}]}]],["$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$12"}}]]
+13:[["children",{"s":"speech","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ts-gitbook/_next/static/chunks/2j074q62f-47p.css","precedence":"next"}],["$","script","script-0",{"src":"/ts-gitbook/_next/static/chunks/0qvqrcmg_a4tv.js","async":true}],["$","script","script-1",{"src":"/ts-gitbook/_next/static/chunks/3i0mvr8y19pht.js","async":true}]],["$","html",null,{"lang":"ru","data-theme":"dark","data-lite":"off","suppressHydrationWarning":true,"className":"-FONpq_variable XJwpvq_variable QHMWbW_variable","children":[["$","head",null,{"children":[null,["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=localStorage.getItem('theme-pref');var sys=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',(p==='light'||p==='dark')?p:sys);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=localStorage.getItem('lite-pref');var c=(navigator.connection||{});var slow=c.saveData===true||c.effectiveType==='2g'||c.effectiveType==='slow-2g';var on=(p==='on')||((p==='auto'||p==null)&&slow);document.documentElement.setAttribute('data-lite',on?'on':'off');}catch(e){document.documentElement.setAttribute('data-lite','off');}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{document.documentElement.lang=/^\\/en(\\/|$)/.test(location.pathname)?'en':'ru';}catch(e){}})();"}}],false,["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=location.pathname;var b=\"/ts-gitbook\";if(b&&p.indexOf(b)===0)p=p.slice(b.length)||'/';var l=document.createElement('link');l.rel='canonical';l.href=\"https://ai.synergify.com\"+p;document.head.appendChild(l);}catch(e){}})();"}}]]}],["$","body",null,{"children":[null,["$","$L4",null,{"children":["$","$L5",null,{"children":[false,["$","$L7",null,{"children":[["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{"children":["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}],"notFound":[["$","$L10",null,{}],[]]}]}]]}]]}]}]]}]]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a0a0f"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ораторское мастерство — Точка Сборки"}],["$","meta","1",{"name":"description","content":"Шесть уроков ораторского мастерства: подготовка, структура, приёмы, голос, запоминание, работа с залом. Служа, а не манипулируя."}],["$","meta","2",{"name":"author","content":"Alexander Mamaev"}],["$","link","3",{"rel":"manifest","href":"/ts-gitbook/manifest.webmanifest"}],["$","meta","4",{"name":"publisher","content":"Synergify n-Labs"}],["$","meta","5",{"name":"robots","content":"noindex, nofollow"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Точка Сборки"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","9",{"property":"og:title","content":"Ораторское мастерство — Точка Сборки"}],["$","meta","10",{"property":"og:description","content":"Шесть уроков ораторского мастерства: подготовка, структура, приёмы, голос, запоминание, работа с залом. Служа, а не манипулируя."}],["$","meta","11",{"property":"og:site_name","content":"Точка Сборки"}],["$","meta","12",{"property":"og:locale","content":"ru_RU"}],["$","meta","13",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","14",{"name":"twitter:card","content":"summary"}],["$","meta","15",{"name":"twitter:title","content":"Ораторское мастерство — Точка Сборки"}],["$","meta","16",{"name":"twitter:description","content":"Шесть уроков ораторского мастерства: подготовка, структура, приёмы, голос, запоминание, работа с залом. Служа, а не манипулируя."}],["$","link","17",{"rel":"icon","href":"/ts-gitbook/icon.svg?icon.02colo4matpyy.svg","sizes":"any","type":"image/svg+xml"}],"$L26"]}]}],null]}],"$L27"]}],"p":"$@28","v":null,"s":"$12"}},"u":"$@29","b":"O_XrnZn3YXftL1wldMVYv"}
+2a:I[6250,["$2","$3"],"OutletBoundary"]
+2c:I[11845,["$2","$3"],"IconMark"]
+1a:["$","div",null,{"children":"Освоить приёмы, что держат внимание без давления."}]
+1b:["$","li","delivery",{"style":{"fontSize":".9rem","color":"var(--text-secondary)","lineHeight":1.5},"children":[["$","$L19",null,{"href":"/speech/delivery/","style":{"color":"var(--text-accent)","fontWeight":600,"textDecoration":"none"},"children":"Техника произнесения"}],["$","div",null,{"children":"Владеть голосом: интонация, дикция, артикуляция, темп, пауза, жест."}]]}]
+1c:["$","li","memory",{"style":{"fontSize":".9rem","color":"var(--text-secondary)","lineHeight":1.5},"children":[["$","$L19",null,{"href":"/speech/memory/","style":{"color":"var(--text-accent)","fontWeight":600,"textDecoration":"none"},"children":"Запоминание текста"}],["$","div",null,{"children":"Держать текст без зубрёжки — через смысл и опоры."}]]}]
+1d:["$","li","audience",{"style":{"fontSize":".9rem","color":"var(--text-secondary)","lineHeight":1.5},"children":[["$","$L19",null,{"href":"/speech/audience/","style":{"color":"var(--text-accent)","fontWeight":600,"textDecoration":"none"},"children":"Работа с аудиторией"}],["$","div",null,{"children":"Быть в контакте с залом: удерживать внимание и отвечать живо."}]]}]
+1e:["$","script","script-0",{"src":"/ts-gitbook/_next/static/chunks/3m9oofkz-qdf_.js","async":true}]
+1f:["$","$L2a",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+26:["$","$L2c","18",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+12:300
+2b:null
+29:true
+12:C
+14:"$undefined"
+11:"$undefined"
+28:"$undefined"
+20:"$undefined"
